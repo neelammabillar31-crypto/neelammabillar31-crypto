@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Neela 👋
 
-<!--
-**neelammabillar31-crypto/neelammabillar31-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 About Me 🎓 3rd Year Computer Science Engineering student at PES College of Engineering, Mandya
+💻 Passionate about Web Development and Software Development
+🧠 Currently learning Data Structures & Algorithms
+🚀 Aspiring Software Engineer
+💡 Interested in building real-world projects and improving problem-solving skills
 
-Here are some ideas to get you started:
+🚀 Projects 🔹 Hostel Management System
+🔹 Portfolio Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills
+
+💻 Programming Languages Python
+SQL
+JavaScript
+
+🌐 Web Development HTML
+CSS
+JavaScript
+
+🧠 Data Structures & Algorithms Arrays
+Linked Lists
+Stacks & Queues
+Trees
+Graphs
+Basic Dynamic Programming
+
+🎯 Goals 🚀 Crack top tech placements
+💻 Become a Full Stack Developer
+🧠 Master DSA & System Design
+
+📫 Connect With Me 💼 LinkedIn: https://www.linkedin.com/in/neelamma-billar-billar-836b643b9/ 📧 Email: neelammabillar31@gmial.com
