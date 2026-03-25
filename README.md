@@ -37,17 +37,10 @@
 
 ## 🚀 Projects  
 - 🔹 Hostel Management System  
-- 🔹 Portfolio Website  
-- 🔹 DSA Practice Repository  
-
+- 🔹 Portfolio Website
+- 
 ---
 
-## 📊 DSA Practice  
-- ✅ Regular problem solving  
-- 📈 Improving problem-solving skills  
-- 🔥 Solving Easy & Medium problems  
-
----
 
 ## 🎯 Goals  
 - 🚀 Crack top tech placements  
@@ -62,5 +55,4 @@
 
 ---
 
-## ⚡ Fun Fact  
-💡 *"Code. Learn. Build. Repeat."*
+
