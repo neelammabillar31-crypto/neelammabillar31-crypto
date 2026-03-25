@@ -1,36 +1,66 @@
-Hi, I'm Neela 👋
+# 👋 Hi, I'm Neela  
 
-👨‍💻 About Me 🎓 3rd Year Computer Science Engineering student at PES College of Engineering, Mandya
-💻 Passionate about Web Development and Software Development
-🧠 Currently learning Data Structures & Algorithms
-🚀 Aspiring Software Engineer
-💡 Interested in building real-world projects and improving problem-solving skills
+### 👨‍💻 3rd Year CSE Student @ PES College of Engineering, Mandya  
 
-🚀 Projects 
-🔹 Hostel Management System
-🔹 Portfolio Website
+---
 
-🛠️ Skills
+## 🚀 About Me
+- 🎓 Computer Science Engineering Student  
+- 💻 Passionate about Web Development & Software Development  
+- 🧠 Currently learning Data Structures & Algorithms  
+- 🚀 Aspiring Software Engineer  
+- 💡 Love building real-world projects  
 
-💻 Programming Languages Python
-SQL
-JavaScript
+---
 
-🌐 Web Development HTML
-CSS
-JavaScript
+## 🛠️ Skills  
 
-🧠 Data Structures & Algorithms Arrays
-Linked Lists
-Stacks & Queues
-Trees
-Graphs
-Basic Dynamic Programming
+### 💻 Programming Languages
+- Python  
+- JavaScript  
+- SQL  
 
-🎯 Goals 🚀 Crack top tech placements
-💻 Become a Full Stack Developer
-🧠 Master DSA & System Design
+### 🌐 Web Development
+- HTML  
+- CSS  
+- JavaScript  
 
-📫 Connect With Me
-💼 LinkedIn: https://www.linkedin.com/in/neelamma-billar-billar-836b643b9/
-📧 Email: neelammabillar31@gmial.com
+### 🧠 Data Structures & Algorithms
+- Arrays  
+- Linked Lists  
+- Stacks & Queues  
+- Trees  
+- Graphs  
+- Basic Dynamic Programming  
+
+---
+
+## 🚀 Projects  
+- 🔹 Hostel Management System  
+- 🔹 Portfolio Website  
+- 🔹 DSA Practice Repository  
+
+---
+
+## 📊 DSA Practice  
+- ✅ Regular problem solving  
+- 📈 Improving problem-solving skills  
+- 🔥 Solving Easy & Medium problems  
+
+---
+
+## 🎯 Goals  
+- 🚀 Crack top tech placements  
+- 💻 Become a Full Stack Developer  
+- 🧠 Master DSA & System Design  
+
+---
+
+## 📫 Connect With Me  
+- 💼 LinkedIn: https://www.linkedin.com/in/neelamma-billar-billar-836b643b9/  
+- 📧 Email: neelammabillar31@gmail.com  
+
+---
+
+## ⚡ Fun Fact  
+💡 *"Code. Learn. Build. Repeat."*
