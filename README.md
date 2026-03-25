@@ -6,7 +6,8 @@ Hi, I'm Neela 👋
 🚀 Aspiring Software Engineer
 💡 Interested in building real-world projects and improving problem-solving skills
 
-🚀 Projects 🔹 Hostel Management System
+🚀 Projects 
+🔹 Hostel Management System
 🔹 Portfolio Website
 
 🛠️ Skills
@@ -30,4 +31,6 @@ Basic Dynamic Programming
 💻 Become a Full Stack Developer
 🧠 Master DSA & System Design
 
-📫 Connect With Me 💼 LinkedIn: https://www.linkedin.com/in/neelamma-billar-billar-836b643b9/ 📧 Email: neelammabillar31@gmial.com
+📫 Connect With Me
+💼 LinkedIn: https://www.linkedin.com/in/neelamma-billar-billar-836b643b9/
+📧 Email: neelammabillar31@gmial.com
